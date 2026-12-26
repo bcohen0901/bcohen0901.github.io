@@ -1,0 +1,34 @@
+---
+title: "Software"
+banner: software
+---
+
+[I build open-source tools for face research and statistical analysis]{.lead-line}
+
+::: {.card-grid}
+
+::: {.card-item}
+[R package]{.tag}
+
+### pecanr
+
+Partial eta-squared for crossed, nested, and mixed linear mixed models.
+
+```r
+install.packages("pecanr")
+```
+
+[View on CRAN](https://cran.r-project.org/package=pecanr){.card-link}
+:::
+
+::: {.card-item}
+[Web app]{.tag}
+
+### Face Morphing Toolbox
+
+Transform, morph, and average faces in your browser. There's nothing to install.
+
+[View on GitHub](https://github.com/bcohen0901/face-morphing-toolbox){.card-link}
+:::
+
+:::

@@ -1,0 +1,104 @@
+---
+title: "Publications"
+banner: publications
+---
+
+## Published {.band}
+
+::: {.pub}
+### A reanalysis of eye-tracking evidence for the diagnostic features account
+
+**Cohen, B. R.**, Ma, D. S., Palma, T. A., Elias, E., Singh, B., & Correll, J. (2027)
+
+*Journal of Experimental Social Psychology, 128*, 105024
+
+[Read the paper](https://doi.org/10.1016/j.jesp.2026.105024){.btn .btn-primary .btn-sm}
+:::
+
+::: {.pub}
+### Dissecting cross-category recognition: A methodological test of the theory of perceptual expertise
+
+**Cohen, B. R.**, Correll, J., Singh, B., & Lakshmi, A. (2026)
+
+*Journal of Experimental Social Psychology, 124*, 104892
+
+[Read the paper](https://doi.org/10.1016/j.jesp.2026.104892){.btn .btn-primary .btn-sm}
+:::
+
+::: {.pub}
+### Pronouns, faces, and voices: How gender identity labels and phenotypic cues influence anticipated anxiety and avoidance
+
+**Cohen, B. R.**, Paganini, G. A., Goolsby, L., Abelanet, C. K., & Lloyd, E. P. (2026)
+
+*Group Processes & Intergroup Relations*
+
+[Read the paper](https://doi.org/10.1177/13684302261494506){.btn .btn-primary .btn-sm}
+:::
+
+## Under Review {.band}
+
+::: {.pub}
+### Manipulating social category (and other dimensions) independently of individual facial variation: The doppelganger method and a web-based application
+
+**Cohen, B. R.**, Lakshmi, A., & Correll, J.
+
+[Revise & resubmit]{.pub-status}
+:::
+
+::: {.pub}
+### Seeing faces through groups: Asymmetric divergence of group-associated visual information
+
+**Cohen, B. R.**, & Hong, Y.
+
+[Revise & resubmit]{.pub-status}
+:::
+
+::: {.pub}
+### Ingroup heterogeneity in emotion perception
+
+**Cohen, B. R.**, Ratner, K. G., & Hong, Y.
+
+[Revise & resubmit]{.pub-status}
+:::
+
+::: {.pub}
+### Teachers' emotion regulation strategies: Implications for children's well-being
+
+Legette, K. B., Dong, Y., **Cohen, B. R.**, & Baral, K.
+
+[Revise & resubmit]{.pub-status}
+:::
+
+::: {.pub}
+### Teachers' racial inequity beliefs and children's social-emotional competency development in middle childhood
+
+Legette, K. B., **Cohen, B. R.**, Bansemer, E., & Vinasco, M.
+
+[Revise & resubmit]{.pub-status}
+:::
+
+::: {.pub}
+### Partial eta-squared for linear mixed models: A direct precise approach and R implementation
+
+**Cohen, B. R.**, & Correll, J.
+
+[Under review]{.pub-status}
+:::
+
+::: {.pub}
+### Facial evidence matters less for stereotype-consistent judgments: Weaker formidability-aggression associations in Black vs. White faces
+
+Brodie, K., **Cohen, B. R.**, & Hong, Y.
+
+[Under review]{.pub-status}
+:::
+
+::: {.pub}
+### Universal or categorical? Exploring face processing norms with adaptation aftereffects
+
+**Cohen, B. R.**, & Correll, J.
+
+[Under review]{.pub-status}
+:::
+
+Manuscripts in preparation and conference presentations are listed in my [CV](cv.qmd).

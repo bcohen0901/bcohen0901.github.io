@@ -1,0 +1,61 @@
+---
+title: "Research"
+banner: research
+---
+
+[A few of the questions I'm trying to answer]{.lead-line}
+
+::: {.questions}
+- Why do we have a harder time recognizing faces from other groups?
+  [People are reliably better at recognizing faces from their own social groups than faces from other groups, a phenomenon known as the cross-category recognition deficit. Although this effect is robust, its underlying mechanisms remain contested. One possibility is that we have more experience with ingroup faces, so we are better equipped to tell them apart. Another is that we are more motivated to attend to what makes ingroup members unique. I aim to understand whether simply perceiving someone as belonging to another group makes their face harder to remember.]{.q-note}
+- How do facial cues shape our impressions of others?
+  [Faces provide a rich source of information for social judgments. Yet how we interpret that information may depend on the social categories we assign to a face. For instance, women who look more dominant also tend to look less trustworthy, whereas this association is weaker or absent for men. My research explores how social categories like gender and race shape the facial information people rely on when they make these judgments.]{.q-note}
+- Do "they" all look alike while "we" all look different?
+  [People tend to perceive greater variability among members of their own group than among members of other groups. I'm interested in the extent to which this tendency generalizes across different aspects of face perception, even among groups created through arbitrary assignment.]{.q-note}
+- Is there one "average face" in our heads, or one for each group?
+  [When we encounter a face, we may encode its features relative to a mental representation of the average face. Because our experiences with faces are not evenly distributed across social groups, this representation may be shaped disproportionately by our experience with ingroup faces. However, it is unclear whether we rely on a single norm when perceiving faces or develop distinct norms for different groups. Understanding how these norms are organized may help explain why we perceive, evaluate, and remember members of our own and other groups differently.]{.q-note}
+- Can we change a face's apparent group membership while preserving what makes it distinctive?
+  [The facial features that distinguish one person from another are often intertwined with those that signal social group membership, making it difficult to disentangle their respective influences on social perception. Imagine a man with thin, arched eyebrows, a relatively long nose, and a small mole on his right cheek. Using the doppelganger method, we can create a version of that face that retains these distinctive features but is perceived as a woman. This allows us to investigate how perceived group membership shapes our responses to otherwise similar faces. I also develop open-source tools that enable other researchers to apply this approach to their own stimuli. See [Software](software.qmd).]{.q-note}
+:::
+
+## Selected Papers {.band}
+
+::: {.card-grid}
+
+::: {.card-item}
+[Face recognition · Eye-tracking]{.tag}
+
+### A reanalysis of eye-tracking evidence for the diagnostic features account
+
+*Journal of Experimental Social Psychology* (2027)
+
+Looking at a feature longer helps you recognize a face, up to a point. That pattern holds no matter whose face it is or who is looking.
+
+[Read the paper](https://doi.org/10.1016/j.jesp.2026.105024){.card-link}
+:::
+
+::: {.card-item}
+[Face recognition · Expertise]{.tag}
+
+### Dissecting cross-category recognition
+
+*Journal of Experimental Social Psychology* (2026)
+
+A methodological test of the idea that perceptual expertise explains why some faces are harder to recognize.
+
+[Read the paper](https://doi.org/10.1016/j.jesp.2026.104892){.card-link}
+:::
+
+::: {.card-item}
+[Gender · Impressions]{.tag}
+
+### Pronouns, faces, and voices
+
+*Group Processes & Intergroup Relations* (2026)
+
+How gender identity labels combine with faces and voices to shape anticipated anxiety and avoidance.
+
+[Read the paper](https://doi.org/10.1177/13684302261494506){.card-link}
+:::
+
+:::

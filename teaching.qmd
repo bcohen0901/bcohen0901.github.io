@@ -1,0 +1,24 @@
+---
+title: "Teaching"
+banner: teaching
+---
+
+## Teaching Assistantships {.band}
+
+::: {.timeline}
+[Fall 2026]{.when} [**Social Psychology**<br>University of Colorado Boulder]{.what}
+
+[Spring 2026]{.when} [**Research Methods in Social Psychology**<br>University of Colorado Boulder]{.what}
+
+[Spring 2025]{.when} [**Qualitative Research Methods**<br>University of Colorado Boulder]{.what}
+
+[Fall 2024]{.when} [**Research Methods in Psychology**<br>University of Colorado Boulder]{.what}
+:::
+
+## Workshops & Guest Lectures {.band}
+
+::: {.timeline}
+[Fall 2025, Fall 2026]{.when} [**RStudio Workshop**<br>Assistant facilitator]{.what}
+
+[Fall 2025]{.when} [**Qualitative Research Methods**<br>Guest lecturer]{.what}
+:::

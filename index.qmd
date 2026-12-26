@@ -1,0 +1,48 @@
+---
+title: "Brandon R. Cohen"
+subtitle: "Ph.D. Student in Social Psychology<br>University of Colorado Boulder"
+pagetitle: "Brandon R. Cohen"
+banner: home
+home: true
+---
+
+:::: {.intro}
+![](images/portrait.jpg){.intro-photo fig-alt="Brandon Cohen smiling in front of a stone campus building"}
+
+::: {.intro-text}
+[Welcome!]{.eyebrow}
+
+## Face Perception & Social Categories
+
+I'm a Ph.D. student at the University of Colorado Boulder (CU), working with Joshua Correll. I study how people see faces, and how social categories like race and gender shape what we notice, who we remember, and the impressions we form.
+
+My work combines behavioral experiments, computational modeling, eye-tracking, and new ways of manipulating face images. I also build open-source tools for face research and mixed-model analysis.
+:::
+::::
+
+::: {.button-row}
+[Explore my research](research.qmd){.btn .btn-primary}
+[View my CV](cv.qmd){.btn .btn-primary}
+:::
+
+## Explore More {.band}
+
+```{=html}
+<nav class="icon-row" aria-label="Explore the site">
+<a href="research.html"><i class="bi bi-search"></i><strong>Research</strong><span>Questions I'm working on</span></a>
+<a href="publications.html"><i class="bi bi-file-earmark-text"></i><strong>Publications</strong><span>Papers and work under review</span></a>
+<a href="software.html"><i class="bi bi-code-slash"></i><strong>Software</strong><span>Tools for faces and statistics</span></a>
+<a href="teaching.html"><i class="bi bi-book"></i><strong>Teaching</strong><span>Courses and workshops</span></a>
+<a href="mailto:brandon.cohen-1@colorado.edu"><i class="bi bi-envelope"></i><strong>Contact</strong><span>Send me an email</span></a>
+</nav>
+```
+
+## Education {.band}
+
+::: {.timeline}
+[Expected 2029]{.when} [**Ph.D., Social Psychology**<br>University of Colorado Boulder]{.what}
+
+[2026]{.when} [**M.A., Psychology**<br>University of Colorado Boulder]{.what}
+
+[2024]{.when} [**B.A., Psychology**, *summa cum laude*<br>University of Denver]{.what}
+:::

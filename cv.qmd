@@ -1,0 +1,9 @@
+---
+title: "CV"
+pagetitle: "Curriculum Vitae"
+banner: cv
+---
+
+[Download PDF](files/Brandon_Cohen_CV.pdf){.btn .btn-primary}
+
+<embed class="cv-embed" src="files/Brandon_Cohen_CV.pdf" type="application/pdf" />

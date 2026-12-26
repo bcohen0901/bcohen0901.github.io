@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  resources:
+    - files/
+    - images/
+
+website:
+  title: "Brandon R. Cohen"
+  site-url: https://bcohen0901.github.io
+  description: "Social psychology Ph.D. student at the University of Colorado Boulder studying face perception and social categorization."
+  favicon: images/favicon.png
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Software
+        href: software.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    center: "© 2026 Brandon R. Cohen · Built with [Quarto](https://quarto.org)"
+    right:
+      - icon: envelope
+        href: mailto:brandon.cohen-1@colorado.edu
+        aria-label: Email
+      - icon: github
+        href: https://github.com/bcohen0901
+        aria-label: GitHub
+      - text: ORCID
+        href: https://orcid.org/0009-0004-1802-3435
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+    template-partials:
+      - partials/title-block.html
+    page-layout: full
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
