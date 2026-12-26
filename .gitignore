@@ -3,3 +3,6 @@
 
 **/*.quarto_ipynb
 /.cv-tmp/
+
+# iCloud sync duplicates such as "research 2.html"
+* [0-9].*
