@@ -11,10 +11,9 @@ profiles:
   - name: LinkedIn
     icon: linkedin
     url: "https://www.linkedin.com/in/brandon-cohen-2830b2277/"
-  # Add your Google Scholar address, then remove the "# " from these three lines
-  # - name: Google Scholar
-  #   icon: mortarboard-fill
-  #   url: "PASTE-LINK-HERE"
+  - name: Google Scholar
+    icon: mortarboard-fill
+    url: "https://scholar.google.com/citations?user=lEdj6wsAAAAJ&hl=en"
   - name: GitHub
     icon: github
     url: "https://github.com/bcohen0901"
