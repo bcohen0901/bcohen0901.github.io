@@ -36,6 +36,11 @@ body { line-height: 1.65; overflow-x: clip; }
 .page-banner h1.title::after { content: ""; display: block; width: 90px; height: 5px; border-radius: 3px; background: $gold; margin-top: 1rem; }
 .page-banner .subtitle { color: #dbe8e3; font-size: 1.15rem; line-height: 1.55; margin: 1.1rem 0 0; }
 
+.profile-links { position: relative; display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
+.profile-links a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.45); border-radius: 50%;
+  color: #fff; font-size: 1.2rem; text-decoration: none; transition: background .15s, color .15s; }
+.profile-links a:hover, .profile-links a:focus-visible { background: $gold; border-color: $gold; color: $pine; }
+.profile-text { font-size: 1.05rem; font-weight: 600; line-height: 1; }
 .page-banner-home h1.title { font-size: clamp(2.2rem, 4.2vw, 3.1rem); }
 .page-banner-home .banner-art { width: min(52%, 660px); }
 /* Quarto adds an empty title block and its own margins around ours */

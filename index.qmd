@@ -4,6 +4,26 @@ subtitle: "Ph.D. Student in Social Psychology<br>University of Colorado Boulder"
 pagetitle: "Brandon R. Cohen"
 banner: home
 home: true
+profiles:
+  - name: Bluesky
+    icon: bluesky
+    url: "https://bsky.app/profile/brandon-cohen-1.bsky.social"
+  - name: LinkedIn
+    icon: linkedin
+    url: "https://www.linkedin.com/in/brandon-cohen-2830b2277/"
+  # Add your Google Scholar address, then remove the "# " from these three lines
+  # - name: Google Scholar
+  #   icon: mortarboard-fill
+  #   url: "PASTE-LINK-HERE"
+  - name: GitHub
+    icon: github
+    url: "https://github.com/bcohen0901"
+  - name: ORCID
+    text: iD
+    url: "https://orcid.org/0009-0004-1802-3435"
+  - name: Email
+    icon: envelope
+    url: "mailto:brandon.cohen-1@colorado.edu"
 ---
 
 :::: {.intro}

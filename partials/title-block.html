@@ -2,4 +2,9 @@
 <div class="banner-art" style="background-image:url('images/banner-$banner$.svg')" aria-hidden="true"></div>
 <h1 class="title">$title$</h1>
 $if(subtitle)$<p class="subtitle">$subtitle$</p>$endif$
+$if(profiles)$
+<div class="profile-links">
+$for(profiles)$<a href="$profiles.url$" rel="me noopener" aria-label="$profiles.name$" title="$profiles.name$">$if(profiles.icon)$<i class="bi bi-$profiles.icon$" aria-hidden="true"></i>$else$<span class="profile-text" aria-hidden="true">$profiles.text$</span>$endif$</a>
+$endfor$</div>
+$endif$
 </header>
